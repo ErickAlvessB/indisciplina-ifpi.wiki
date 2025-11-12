@@ -1,6 +1,8 @@
 # 1. Escopo do Projeto
+O seguinte projeto busca resolver o problema da restrições do acesso às informações da indisciplinas em relação aos pais dos alunos do IFPI Instituto Federal do Piauí.)
 
 # 2. Problema
+Os país dos alunos do IFPI sofrem dificuldades para acessar às informações da indisciplinas, para monitorar as penalidades de seus filhos.
 
 ## 2.1 Instrução do Problema
 
