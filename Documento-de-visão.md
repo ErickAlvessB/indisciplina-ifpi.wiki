@@ -87,4 +87,5 @@ Detalhes da Ocorrência: Consulta à motivação, à penalidade aplicada e ao st
 # 6. Restrições
 ## 6.1 Restrições de Design
 ## 6.2 Restrições de Segurança
+O sistema de gerenciamento de ocorrências deve garantir a autenticação obrigatória de todos os servidores e docentes através do SUAP
 ## 6.3 Restrições de Metodologia (Processos e Ferramentas)
