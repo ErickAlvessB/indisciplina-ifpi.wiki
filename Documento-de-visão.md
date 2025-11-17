@@ -1,5 +1,6 @@
 # 1. Escopo do Projeto
-O seguinte projeto busca resolver o de gerenciamento das indisciplinas IFPI Instituto Federal do Piauí.)
+O seguinte projeto produzirá um sistema de gerenciamentos de indisciplinas dos alunos do Instituto Federal do Piauí. No sistema, será possível gerenciar as indisciplinas —— criar, atualizar, deletar, visualizar. O sistema oferecerá diferentes níveis de acessos, para alunos, professores, coordenadores, secretários e país dos alunos. Cada nível de acesso possuirá diferentes funcionalidades. O sistema estará de acordo com as normas de conduta e o regime disciplinar do instituição. O projeto não incluirá integração de sistemas de boletins de alunos, não incluirá módulo de gerenciamento de matrículas, não incluirá histórico acadêmico geral, não será desenvolvido aplicativo para dispositivos móveis. 
+
 
 # 2. Problema
 Há dificuldades para gerenciar as indisciplinas. Garantir o acesso as informações para os interessados(pais, alunos, professores, etc.).
