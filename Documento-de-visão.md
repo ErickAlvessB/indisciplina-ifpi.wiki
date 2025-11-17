@@ -1,18 +1,17 @@
 # 1. Escopo do Projeto
-O seguinte projeto produzirá um sistema de gerenciamentos de indisciplinas dos alunos do Instituto Federal do Piauí. No sistema, será possível gerenciar as indisciplinas —— criar, atualizar, deletar, visualizar. O sistema oferecerá diferentes níveis de acessos, para alunos, professores, coordenadores, secretários e país dos alunos. Cada nível de acesso possuirá diferentes funcionalidades. O sistema estará de acordo com as normas de conduta e o regime disciplinar do instituição. O projeto não incluirá integração de sistemas de boletins de alunos, não incluirá módulo de gerenciamento de matrículas, não incluirá histórico acadêmico geral, não será desenvolvido aplicativo para dispositivos móveis. 
+O seguinte projeto produzirá um sistema de gerenciamentos de indisciplinas dos alunos do Instituto Federal do Piauí. No sistema, será possível gerenciar as indisciplinas — criar, atualizar, deletar, visualizar. O sistema oferecerá diferentes níveis de acessos, para alunos, professores, coordenadores, secretários e país dos alunos. Cada nível de acesso possuirá diferentes funcionalidades. O sistema estará de acordo com as normas de conduta e o regime disciplinar do instituição. O projeto não incluirá integração de sistemas de boletins de alunos, não incluirá módulo de gerenciamento de matrículas, não incluirá histórico acadêmico geral, não será desenvolvido aplicativo para dispositivos móveis. 
 
 
 # 2. Problema
-Há dificuldades para gerenciar as indisciplinas. Garantir o acesso as informações para os interessados(pais, alunos, professores, etc.).
-## 2.1 Instrução do Problema
+A ausência de um sistema de um sistema integrado para gerenciamentos de indisciplinas prejudica o acompanhamento dos alunos. Atualmente, o controle das ocorrências disciplinares é feito pelo SUAP(Sistema Unificado de Administração Pública), no entanto a ferramenta mostra-se insuficiente. A ferramenta unificada não fornece acesso das informações aos país dos alunos. O processo de solicitação professor-coordenador é feito, na maioria das vezes, informalmente, perdas de informações são consequências. 
 
 ## 2.2 Problemas a serem resolvidos
 |   |   |
 |---|---|
-| O problema é|Gerenciar as indiciplinas|
-| O que afeta|Pais de alunos, Discentes, Doscentes, Coodernadores |
-| O impacto do problema é |Dificuldade para gerenciar, acessar informações pelos afetados|
-| Uma solução seria|Uma nova funcionalidade no sistema existente para resolvendo os problemas|
+| O problema é|A ineficiência no registro, rastreamento e comunicação das ocorrências disciplinares.|
+| O que afeta|Pais de Alunos: Falta de visibilidade para acompanhamento. Discentes: Inconsistência no tratamento das indisciplinas. Docentes: Dificuldade no registro e comunicação informal. Coordenadores: Sobrecarga de trabalho na consolidação manual dos dados e perda de informações.|
+| O impacto do problema é |Risco de Informação: Perda de dados e histórico de ocorrências. Desalinhamento: Falta de comunicação efetiva entre escola e família (pais).|
+| Uma solução seria|Desenvolver um novo sistema resolvendo a lacuna de comunicação e gerenciamento|
 
 
 # 3. Descrição da Parte Interessada e do Usuário
