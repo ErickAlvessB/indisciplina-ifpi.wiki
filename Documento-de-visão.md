@@ -52,9 +52,37 @@ Geração de Relatórios Dinâmicos: Capacidade de gerar relatórios para análi
 
 ### 4.2.4 Recursos para os Pais e Alunos
 Acesso à Informação: Visualização das ocorrências disciplinares associadas ao aluno.
-
 Detalhes da Ocorrência: Consulta à motivação, à penalidade aplicada e ao status de resolução da indisciplina.
+
 # 5. Recursos do Produto(Funcionalidades)
+
+## 5.1 Funcionalidades de Integração e Sistema
+| ID | Funcionalidade | Descrição | 
+| ---| -------------- | --------- | 
+| F-1.1| Integração de Dados de Usuário | O sistema deve se conectar ao SUAP para importar e manter atualizados os cadastros de: Alunos, Docentes, Coordenadores e Cursos.|
+| F-1.2 | Autenticação | Todos os usuários devem ser autenticados usando as credenciais do SUAP para garantir a segurança.|
+| F-1.3 | Gerenciamento de Perfis | O sistema deve reconhecer e aplicar as permissões de acesso com base no perfil do usuário
+## 5.2 Funcionalidades para o Docente
+| ID | Funcionalidade | Descrição | 
+| -- | -------------- | --------- | 
+| F-2.1 | Registro de Ocorrência | Um formulário simplificado para o professor registrar detalhes de uma indisciplina | 
+| F-2.2 | Encaminhamento ao Coordenador | Após o registro, a ocorrência deve ser automaticamente encaminhada ao Coordenador responsável pelo curso | 
+| F-2.3 | Consulta ao Status de Solicitação | O professor deve conseguir visualizar todas as ocorrências que ele mesmo registrou, bem como o status atual| 
+
+## 5.3 Funcionalidades para o Coordenador
+| ID | Funcionalidade | Descrição | 
+| -- | -------------- | --------- | 
+| F-3.1 | Painel de Ocorrências Pendentes | Uma área para visualizar todas as ocorrências recém-enviadas e que requerem validação ou ação. | 
+| F-3.2 | Validação e Aplicação de Penalidade | Funcionalidade para validar a ocorrência, aplicar a penalidade cabível e registrar o processo de comunicação. | 
+| F-3.3 | Geração de Relatórios Analíticos | Ferramenta para gerar relatórios personalizados para auxiliar na tomada de decisão pedagógica.| 
+| F-3.4 | Gestão do Histórico do Aluno | Acesso completo e consolidado ao histórico disciplinar de um aluno específico, com filtros por período e tipo de ocorrência. | 
+
+## 5.4 Funcionalidades para Pais e Alunos
+| ID | Funcionalidade | Descrição | 
+| -- | -------------- | --------- | 
+| F-4.1 | Visualização do Histórico (Externo) | Uma interface onde Pais e Alunos podem visualizar apenas as ocorrências disciplinares relacionadas ao aluno. | 
+| F-4.2 | Detalhes da Ocorrência | Para cada registro, deve ser exibido o tipo de indisciplina, a motivação, a data de registro e a penalidade aplicada pelo Coordenador. | 
+| F-4.3 | Notificações Automatizadas | Envio de notificação aos pais sempre que uma nova ocorrência for validada e aplicada.| 
 
 # 6. Restrições
 ## 6.1 Restrições de Design
