@@ -8,13 +8,24 @@ A ausência de um sistema de um sistema integrado para gerenciamentos de indisci
 ## 2.2 Problemas a serem resolvidos
 |   |   |
 |---|---|
-| O problema é|A ineficiência no registro, rastreamento e comunicação das ocorrências disciplinares.|
-| O que afeta|Pais de Alunos: Falta de visibilidade para acompanhamento. Discentes: Inconsistência no tratamento das indisciplinas. Docentes: Dificuldade no registro e comunicação informal. Coordenadores: Sobrecarga de trabalho na consolidação manual dos dados e perda de informações.|
-| O impacto do problema é |Risco de Informação: Perda de dados e histórico de ocorrências. Desalinhamento: Falta de comunicação efetiva entre escola e família (pais).|
-| Uma solução seria|Desenvolver um novo sistema resolvendo a lacuna de comunicação e gerenciamento|
+| **O problema é**|A ineficiência no registro, rastreamento e comunicação das ocorrências disciplinares.|
+| **O que afeta**|Pais de Alunos: Falta de visibilidade para acompanhamento. Discentes: Inconsistência no tratamento das indisciplinas. Docentes: Dificuldade no registro e comunicação informal. Coordenadores: Sobrecarga de trabalho na consolidação manual dos dados e perda de informações.|
+| **O impacto do problema é** |Risco de Informação: Perda de dados e histórico de ocorrências. Desalinhamento: Falta de comunicação efetiva entre escola e família (pais).|
+| **Uma solução seria**|Desenvolver um novo sistema resolvendo a lacuna de comunicação e gerenciamento|
 
 
 # 3. Descrição da Parte Interessada e do Usuário
+## 3.1 Resumo das Partes Interessadas.
+
+Esta seção descreve os grupos que interagirão diretamente com o novo sistema de gerenciamento de indisciplinas e suas principais necessidades.
+
+| Grupo de Usuário | Descrição da Interação | Necessidade Chave no Novo Sistema |
+| :--- | :--- | :--- |
+| **Professores** | Docentes responsáveis pelo registro inicial das ocorrências e comunicação de encaminhamento. | **Simplicidade e Padronização** no registro e comunicação rastreável com o Coordenador. |
+| **Coordenadores** | Gestores do processo disciplinar; responsáveis pela validação, acompanhamento e geração de relatórios. | **Visibilidade Total e Rastreabilidade** do histórico de ocorrências de cada aluno para tomada de decisão. |
+| **Pais** | Responsáveis que necessitam acompanhar o histórico disciplinar e as notificações em tempo hábil. | **Acesso Seguro e Transparente** e notificações em tempo real sobre ocorrências. |
+| **Alunos** | Usuários que são objeto do registro e precisam de transparência no processo. | **Clareza e Notificação** sobre o próprio histórico e fácil acesso às regras disciplinares da instituição. |
+| **Secretários** | Pessoal de apoio que pode auxiliar na geração de documentos oficiais e manutenção de registros. | **Facilidade na Emissão** de relatórios e documentos legais relacionados às ocorrências. |
 
 # 4. Visão Geral do Produto
 
