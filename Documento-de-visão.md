@@ -30,8 +30,30 @@ Esta seção descreve os grupos que interagirão diretamente com o novo sistema 
 # 4. Visão Geral do Produto
 
 ## 4.1 Perspectiva do Produto
-## 4.2 Resumo dos Recursos
+Este sistema tem como objetivo facilitar o gerenciamento das ocorrências disciplinares. O sistema em questão utilizaria dados fornecidos pelo SUAP(Sistema Unificado de Administração Pública). No sistema, diferentes tipos de usuário possuirão diferentes funcionalidades, cabe aos professores enviar solicitações de indisciplinas, analisar seu histórico de solicitações, aos coordenadores gerar relatórios, quais alunos mais recebem disciplinas, quais professores mais enviam solicitações, etc, aplicar indisciplinas, aos país e alunos analisar suas informações de indisciplinas, a motivação, a penalidade, etc.  
 
+## 4.2 Resumo dos Recursos
+### 4.2.1 Recursos Comuns (Integração)
+Integração com SUAP: Utilização de dados fornecidos pelo SUAP como base para o novo sistema.
+
+Gerenciamento de Perfis: Controle de acesso baseado no tipo de usuário (Professor, Coordenador, Pai/Aluno) e permissões.
+
+### 4.2.2 Recursos para o Docente (Professor)
+Registro de Ocorrência: Funcionalidade para o envio rápido e formal de solicitações de indisciplinas.
+
+Visualização de Histórico Pessoal: Acesso ao histórico de ocorrências registradas pelo próprio professor (solicitações enviadas) e seu status.
+
+### 4.2.3 Recursos para o Coordenador
+Painel de Gerenciamento: Visão consolidada de todas as ocorrências pendentes e em andamento.
+
+Aplicação de Penalidade: Ferramenta para aplicar, registrar e rastrear a penalidade associada à indisciplina.
+
+Geração de Relatórios Dinâmicos: Capacidade de gerar relatórios para análise de tendências.
+
+### 4.2.4 Recursos para os Pais e Alunos
+Acesso à Informação: Visualização das ocorrências disciplinares associadas ao aluno.
+
+Detalhes da Ocorrência: Consulta à motivação, à penalidade aplicada e ao status de resolução da indisciplina.
 # 5. Recursos do Produto(Funcionalidades)
 
 # 6. Restrições
