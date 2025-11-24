@@ -104,29 +104,32 @@ Aplicar Advertência Oral.(Conforme práticas institucionais, como no IFPI — I
 Registrar formalmente a advertência oral, quando necessário, para controle disciplinar.
 
 Caso a ocorrência seja grave ou reincidente, encaminhar para instância superior.
-
 Aplicar a sanção cabível dentro de sua competência.
-# 7. Restrições
-## 7.1 Restrições de Design
-### 7.1.1 Interface Responsiva:
+
+# 7. Casos de Usos
+## 7.1 Diagrama de Casos de Usos
+![Diagrama de Casos de Uso para o sistema de gerenciamento de indisciplinas ](url)
+# 8. Restrições
+## 8.1 Restrições de Design
+### 8.1.1 Interface Responsiva:
 O sistema deve ser projetado para uso prioritário em desktop, mas com responsividade mínima que permita consultas básicas em dispositivos móveis via navegador.
 
-### 7.1.2 Padronização Visual:
+### 8.1.2 Padronização Visual:
 A interface deve seguir padrões de design consistentes com os sistemas institucionais do IFPI e com o estilo visual do SUAP, garantindo coerência entre plataformas.
 
 
-### 7.1.3 Níveis de Acesso Definidos:
+### 8.1.3 Níveis de Acesso Definidos:
 A arquitetura do sistema deve contemplar diferentes perfis de usuário (Professores, Coordenadores, Pais, Alunos, Secretários), limitando funções e telas com base em permissões previamente definidas.
 
-## 7.2 Restrições de Segurança
-### 7.2.1 Autenticação via SUAP (Obrigatória)
+## 8.2 Restrições de Segurança
+### 8.2.1 Autenticação via SUAP (Obrigatória)
 Todos os servidores (docentes, coordenadores, técnicos) devem acessar o sistema obrigatoriamente com suas credenciais institucionais do SUAP.
 
-### 7.2.2 Controle de Permissões:
+### 8.2.2 Controle de Permissões:
 Deve haver rigoroso controle de acesso baseado no perfil do usuário, garantindo que pais e alunos visualizem apenas seus próprios dados e que apenas docentes e coordenadores possam registrar ou editar ocorrências.
 
-### 7.2.3 Proteção de Dados Sensíveis:
+### 8.2.3 Proteção de Dados Sensíveis:
 As informações disciplinares dos alunos devem ser protegidas por mecanismos adequados de criptografia e boas práticas de segurança, em conformidade com a LGPD.
-## 7.3 Restrições de Metodologia (Processos e Ferramentas)
-### 7.3.1 Documentação Formal:
+## 8.3 Restrições de Metodologia (Processos e Ferramentas)
+### 8.3.1 Documentação Formal:
 O projeto deve registrar requisitos, casos de uso, diagramas e decisões técnicas em documentação oficial, seguindo o formato institucional.
