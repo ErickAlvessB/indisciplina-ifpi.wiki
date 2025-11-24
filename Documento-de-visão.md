@@ -108,7 +108,8 @@ Aplicar a sanção cabível dentro de sua competência.
 
 # 7. Casos de Usos
 ## 7.1 Diagrama de Casos de Usos
-![Diagrama de Casos de Uso para o sistema de gerenciamento de indisciplinas ](url)
+<img src="https://github.com/ErickAlvessB/indisciplina-ifpi/blob/a7c88a7cbb2a623d954187a1ac14d45588836033/gerenciamentoindisciplinas.drawio.png" alt ="Diagrama de Casos de Uso para o sistema de gerenciamento de indisciplinas">
+
 # 8. Restrições
 ## 8.1 Restrições de Design
 ### 8.1.1 Interface Responsiva:
