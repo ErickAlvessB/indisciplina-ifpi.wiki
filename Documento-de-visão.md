@@ -84,27 +84,49 @@ Detalhes da Ocorrência: Consulta à motivação, à penalidade aplicada e ao st
 | F-4.2 | Detalhes da Ocorrência | Para cada registro, deve ser exibido o tipo de indisciplina, a motivação, a data de registro e a penalidade aplicada pelo Coordenador. | 
 | F-4.3 | Notificações Automatizadas | Envio de notificação aos pais sempre que uma nova ocorrência for validada e aplicada.| 
 
-# 6. Restrições
-## 6.1 Restrições de Design
-### 6.1.1 Interface Responsiva:
+# 6. Fluxos do negócios
+## 6.1 Fluxo do cadastro de uma indisciplina até a sanção
+
+### 6.1.1 Professor observa uma indisciplina
+O professor presencia ou toma conhecimento de um comportamento indisciplinado praticado por um aluno.
+O professor comunica a ocorrência ao Coordenador de Curso.
+
+### 6.1.2 Atuação da Coordenação (Coordenador de Curso)
+#### 6.1.2.1 Responsabilidades da Coordenação
+Receber a comunicação da ocorrência.
+Registrar a indisciplina no sistema (SUAP ou sistema equivalente).
+Avaliar a gravidade da infração.
+
+#### 6.1.2.2 Competência da Coordenação
+Aplicar Advertência Oral.(Conforme práticas institucionais, como no IFPI — Instituto Federal do Piauí)
+
+#### 6.1.2.3 Procedimentos
+Registrar formalmente a advertência oral, quando necessário, para controle disciplinar.
+
+Caso a ocorrência seja grave ou reincidente, encaminhar para instância superior.
+
+Aplicar a sanção cabível dentro de sua competência.
+# 7. Restrições
+## 7.1 Restrições de Design
+### 7.1.1 Interface Responsiva:
 O sistema deve ser projetado para uso prioritário em desktop, mas com responsividade mínima que permita consultas básicas em dispositivos móveis via navegador.
 
-### 6.1.2 Padronização Visual:
+### 7.1.2 Padronização Visual:
 A interface deve seguir padrões de design consistentes com os sistemas institucionais do IFPI e com o estilo visual do SUAP, garantindo coerência entre plataformas.
 
 
-### 6.1.3 Níveis de Acesso Definidos:
+### 7.1.3 Níveis de Acesso Definidos:
 A arquitetura do sistema deve contemplar diferentes perfis de usuário (Professores, Coordenadores, Pais, Alunos, Secretários), limitando funções e telas com base em permissões previamente definidas.
 
-## 6.2 Restrições de Segurança
-### 6.2.1 Autenticação via SUAP (Obrigatória)
+## 7.2 Restrições de Segurança
+### 7.2.1 Autenticação via SUAP (Obrigatória)
 Todos os servidores (docentes, coordenadores, técnicos) devem acessar o sistema obrigatoriamente com suas credenciais institucionais do SUAP.
 
-### 6.2.2 Controle de Permissões:
+### 7.2.2 Controle de Permissões:
 Deve haver rigoroso controle de acesso baseado no perfil do usuário, garantindo que pais e alunos visualizem apenas seus próprios dados e que apenas docentes e coordenadores possam registrar ou editar ocorrências.
 
-### 6.2.3 Proteção de Dados Sensíveis:
+### 7.2.3 Proteção de Dados Sensíveis:
 As informações disciplinares dos alunos devem ser protegidas por mecanismos adequados de criptografia e boas práticas de segurança, em conformidade com a LGPD.
-## 6.3 Restrições de Metodologia (Processos e Ferramentas)
-### 6.3.1 Documentação Formal:
+## 7.3 Restrições de Metodologia (Processos e Ferramentas)
+### 7.3.1 Documentação Formal:
 O projeto deve registrar requisitos, casos de uso, diagramas e decisões técnicas em documentação oficial, seguindo o formato institucional.
