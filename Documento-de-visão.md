@@ -109,6 +109,7 @@ Aplicar a sanção cabível dentro de sua competência.
 # 7. Casos de Usos
 ## 7.1 Diagrama de Casos de Usos
 <img src="https://github.com/ErickAlvessB/indisciplina-ifpi/blob/a7c88a7cbb2a623d954187a1ac14d45588836033/gerenciamentoindisciplinas.drawio.png" alt ="Diagrama de Casos de Uso para o sistema de gerenciamento de indisciplinas">
+
 ## 7.2 Diagrama de Classes
 <img src="https://github.com/ErickAlvessB/indisciplina-ifpi/blob/bf6a51a21e7e125446bb71eabdb192a9acf906aa/DiagramadeClasses.drawio.png" alt ="Diagrama de classes para o sistema de gerenciamento de indisciplinas">
 
