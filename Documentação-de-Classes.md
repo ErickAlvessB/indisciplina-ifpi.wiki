@@ -23,7 +23,7 @@ A seguir, uma descrição detalhada de cada interface, suas responsabilidades.
 # 4. Catálogo de Classes
 A seguir, uma descrição detalhada de cada classe, suas responsabilidades e atributos principais.
 
-| **Classe** | **Descrição** | **Atributos principais / Métodos principais** | 
+| **Classe** | **Descrição** | **Atributos principais** | 
 | :--- | :--- | :--- |
 | **Pessoa** | Superclasse que representa qualquer pessoa que interage com o sistema. | nome, cpf, email, telefone  | 
 | **Aluno** | Subclasse de Pessoa. Representa o estudante que pode cometer infrações e receber notificações. | matricula, turma, curso | 
